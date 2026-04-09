@@ -24,50 +24,241 @@
         <div class="text">
          <p>units</p>
         </div>
-        <div class="content"> > </div>
       </div>
       <div class="unit-options">
-        <div class="options">
+        <div class="option">
           <p>switch to imperial</p>
         </div>
         <div class="options">
           <p>Temperature</p>
           <div class="choose">
-           <p>Celsius (&degC)</p>
+           <p class="active">Celsius (&degC)</p>
            <p>Fahrenheit (&degF)</p>
           </div>
         </div>
         <div class="options">
           <p>Wind</p>
           <div class="choose">
-           <p>km/h</p>
+           <p class="active">km/h</p>
            <p>mph</p>
           </div>
         </div>
         <div class="options">
           <p>Precipitation</p>
           <div class="choose">
-           <p>Millimeters (mm)</p>
+           <p class="active">Millimeters (mm)</p>
            <p>Inches(in)</p>
           </div>
         </div>
-        <!-- <div class="options">
-          <p>Celsius (&degC)</p>
-        </div>
-        <div class="options">
-          <p>Fahrenheit (&degC)</p>
-        </div>
-        <div class="options">
-          <p>Wind </p>
-        </div> -->
-
       </div>
     </div>
+    <div class="headline">
+      <h2>How's the sky looking today</h2>
+    </div>
+    <form>
+      <div class="inputgroup">
+        <div class="type">
+          <img src="./assets/images/icon-search.svg" alt="">
+          <input type="text" id="searchs" name="city" placeholder="search for a place">
+        </div>
+        <input type="submit" value="search" id="press">
+      </div>
+    </form>
+    <div class="main-content">
+      <div class="display">
+        <div class="big-display">
+          <div class="display-content">
+            <div class="description">
+              <div class="locate">
+                <h4>city,</h4>
+                <h3>country</h3>
+              </div>
+              <div class="date">date</div>
+            </div>
+            <div class="graphics">
+              <p>img</p>
+              <h2>temp</h2>
+            </div>
+          </div>
+        </div>
+        <div class="unit-display">
+          <section class="uni feels">
+            <p>feels like</p>
+            <p>x</p>
+          </section>
+          <section class="uni humidity">
+            <p>humidity</p>
+            <p>x</p>
+          </section>
+          <section class="uni wind">
+            <p>wind</p>
+            <p>x</p>
+          </section>
+          <section class="uni precip">
+            <p>Precipitation</p>
+            <p>x</p>
+          </section>
+        </div>
+
+        <h4 class="title">Daily forcast</h4>
+        <div class="forcast-display">
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+          <div class="days">
+            <p>tue</p>
+            <p>img</p>
+            <div class="degs">
+              <p>x</p>
+              <p>y</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="forcast">
+        <div class="head">
+          <h4>Hourly forcast</h4>
+          <div class="pick">
+            <p>tuesday</p>
+          </div>
+        </div>
+        <div class="hourlys">
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+          <div class="hours">
+            <div class="time">
+              <p>img</p>
+              <p>t</p>
+            </div>
+            <div class="deegs">
+              <p>n</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="weekdays">
+      <div class="dayss">Monday</div>
+      <div class="dayss active">Tuesday</div>
+      <div class="dayss">Wednesday</div>
+      <div class="dayss">Thursday</div>
+      <div class="dayss">Friday</div>
+      <div class="dayss">Saturday</div>
+      <div class="dayss">Sunday</div>
+    </div>
+
 
   </div>
 
   
   
-
+  <script src="./scripts/forcast.js"></script>
+  <script src="./scripts/scripts.js"></script>
 </body>
 </html>

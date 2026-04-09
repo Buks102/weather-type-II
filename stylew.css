@@ -18,6 +18,7 @@
     --orange:  hsl(28, 100%, 52%);
     --lightblue:hsl(233, 67%, 56%);
     --darkblue: hsl(248, 70%, 36%);
+    --select: rgba(225, 225, 225, 0.1);
 }
 body{
     background: var(--darkestblue);
@@ -27,43 +28,343 @@ body{
 .container{
     width: 80%;
     margin: 2% auto;
-    background: orange;
+    /* background: orange; */
 }
 .headings{
     display: flex;
     justify-content: space-between;
 }
 .units{
-    background: green;
+    background: var(--leastdarkblue);
     width: 10%;
     display: flex;
     align-items: center;
+    cursor: pointer;
+    border-radius: 4%;
+}
+.units:hover{
+  border: 1px solid var(--white);
 }
 
 .units img{
     width: 70%;
 }
 .units>.logo2, 
-.units>.text,
-.units>.content{
+.units>.text{
     margin-left: 7px;
-}
-.units>.text,
-.units>.content{
-    color: var(--lightgrey);
+    color: white;
 }
 
-.units>.content{
+.units > .text > p::after{
+    content: ">";
+    display: inline-block;
+    margin-left: 5px;
     transform: rotate(90deg) scale(0.5, 1);
     font-weight: bold;
     transition: transform 0.3s;
 }
+
+/* .units>.content{
+    transform: rotate(90deg) scale(0.5, 1);
+    font-weight: bold;
+    transition: transform 0.3s;
+} */
 .unit-options{
-    width: 11%;
-    /* height: 50vh; */
-    background: green;
+    width: 10%;
+    background: var(--lessdarkblue);
     position: absolute;
     top: 8vh;
-    left: 79%;
+    left: 79.5%;
+    padding: 0.3%;
+    border-radius: 3%;
+    border: 1px solid var(--select);
+    display: none;
+    /* z-index: 5; */
+
+}
+
+.unit-options .option p{
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  padding: 1.5%;
+  background: var(--select);
+  border-radius: 5px;
+  cursor: pointer;
+}
+.unit-options .option p:hover{
+    border: 1px solid var(--white);
+    /* border-radius: 2%; */
+}
+
+.unit-options .options > :first-child{
+  color: var(--darkgrey);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  padding: 1%;
+  
+}
+.options .choose{
+  width: 100%;
+  border-bottom: 1px solid var(--select);
+  
+}
+
+.unit-options > .options:nth-of-type(4) .choose {
+  border-bottom: none;
+}
+
+
+.options .choose>p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  margin-bottom: 4%;
+  padding: 1%;
+  
+}
+.active{
+    background: var(--select);
+}
+.options .choose > p.active::after {
+    content: "";
+    display: inline-block;
+    width: 10px;         /* width of your checkmark */
+    height: 10px;        /* height of your checkmark */
+    background-image: url('./assets/images/icon-checkmark.svg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left: 8px;   
+    vertical-align: middle;
+}
+
+.headline{
+    width: 60%;
+    margin: 4% auto;
+    text-align: center;
+}
+.headline h2{
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 2rem;
+  color: var(--white);
+  /* font-family: 'DM Sans', sans-serif; */
+
+}
+
+form{
+    width: 40%;
+    margin: 2% auto;
+    padding: 1%;
+}
+.inputgroup{
+    display: flex;
+    width: 100%;
+    gap: 5px;
+}
+.type{
+    display: flex;
+    gap: 2px;
+    width: 80%;
+    background: var(--leastblue);
+    padding: 2%;
+    border-radius: 5px;
+}
+.type>img{
+  width: 15px;
+  /* height: 10px; */
+}
+
+.type > #searchs{
+    border: none;
+    width: 100%;
+    background: var(--leastblue);
+
+}
+.type > #searchs:focus{
+    outline: none;
+
+}
+
+
+#press{ 
+    padding: 1%; 
+    border: none;
+    background: var(--lightblue);
+    color: var(--white);
+    cursor: pointer;
+    border-radius: 5px;
+   
+}
+
+.main-content{
+    width: 100%;
+    height: 88.5vh;
+    display: flex;
+    gap: 20px;
+    margin-top: 1%;
+    background: purple;
+}
+.display{
+    width: 70%;
+    height: 100vh;
+    height: 88.5vh;
+    background: green;
+}
+.forcast{
+    width: 30%;
+    background: orange;
+}
+.big-display{
+    background: url(./assets/images/bg-today-large.svg);
+    background-size: cover;
+    height: 40vh;
+    border-radius: 5px;
+    padding-top: 1%;
+
+}
+.display-content{
+    /* background: yellow; */
+    padding: 1%;
+    margin-top: 15%;
+    display: flex;
+    justify-content: space-between;
+    color: var(--white);
+
+}
+.locate{
+    display: flex;
+    gap: 3px;
+}
+.locate > h4{
+    margin-top: 3%;
+}
+.graphics{
+    display: flex;
+    gap: 30px;
+}
+.graphics > p{
+    margin-top: 5%; 
+}
+
+.unit-display{
+    background: pink;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    margin-top: 4%;
+}
+
+.uni{
+    background: blue;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px ;
+    padding-top: 10px;
+    gap: 30px;
+    width: 40%;
+    height: 15vh;
+    border-radius: 5px;
+
+}
+
+.title{
+    margin-top: 3%;
+}
+
+.forcast-display{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    background: yellow;
+    margin-top: 1%;
+    height: 18vh;
+}
+.days{
+    background: blue;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 30%;
+    height: 18vh;
+    border-radius: 5px;
+
+}
+.degs{
+    background: green;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.head{
+    width: 91%;
+    margin: 1% auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: pink;
+}
+.pick{
+    width: 25%;
+    display: flex;
+    padding: 1%;
+    background: green;
+    color: var(--white);
+    border-radius: 5%;
+}
+.pick::after{
+    content: ">";
+    display: inline-block;
+    margin-left: 5px;
+    transform: rotate(90deg) scale(0.5, 1);
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+.hourlys{
+    width: 89%;
+    height: 80vh;
+    margin: 4% auto;
+    background: brown;
+    padding: 1%;
+}
+.hours{
+    background: yellowgreen;
+    padding: 5%;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+
+}
+.time{
+    display: flex;
+    gap: 3px;
+}
+.weekdays{
+    width: 10%;
+    padding: 0.3%;
+    background: var(--lessdarkblue);
+    position: absolute;
+    top: 41vh;
+    left: 76%;
+    border: 1px solid var(--select);
+    border-radius: 3%;
+    display: none;
+
+
+}
+.dayss{
+    /* background: darkcyan; */
+    padding: 2%;
+    margin-bottom: 3%;
+    border-radius: 5px;
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
 
 }
