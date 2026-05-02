@@ -78,7 +78,7 @@ body{
     padding: 0.3%;
     border-radius: 3%;
     border: 1px solid var(--select);
-    display: none;
+    /* display: none; */
     /* z-index: 5; */
 
 }
@@ -124,6 +124,7 @@ body{
   font-size: 12px;
   margin-bottom: 4%;
   padding: 1%;
+  cursor: pointer;
   
 }
 .active{
@@ -205,30 +206,34 @@ form{
     display: flex;
     gap: 20px;
     margin-top: 1%;
-    background: purple;
+    /* background: purple; */
 }
 .display{
     width: 70%;
     height: 100vh;
     height: 88.5vh;
-    background: green;
+    /* background: green; */
 }
 .forcast{
     width: 30%;
-    background: orange;
+    background: var(--lessdarkblue);
+    border-radius: 5px;
+    border: 1px solid var(--select);
 }
 .big-display{
-    background: url(./assets/images/bg-today-large.svg);
+    /* background: url(./assets/images/bg-today-large.svg); */
+    background: var(--lessdarkblue);
     background-size: cover;
     height: 40vh;
     border-radius: 5px;
     padding-top: 1%;
 
+
 }
 .display-content{
     /* background: yellow; */
-    padding: 1%;
-    margin-top: 15%;
+    padding: 5%;
+    margin-top: 7%;
     display: flex;
     justify-content: space-between;
     color: var(--white);
@@ -236,21 +241,38 @@ form{
 }
 .locate{
     display: flex;
-    gap: 3px;
+    gap: 10px;
+    font-family: 'DM Sans', sans-serif;
+
+    
 }
 .locate > h4{
-    margin-top: 3%;
+    margin-top: 2%;
+}
+.date{
+    color: var(--lightgrey);
+    font-family: 'DM Sans', sans-serif;
+
 }
 .graphics{
     display: flex;
-    gap: 30px;
+    gap: 50px;
+    margin-right: -50px;
+    margin-top: -1%;
 }
 .graphics > p{
     margin-top: 5%; 
 }
+.graphics > h2{
+    font-size: 50px;
+    /* font-family: 'Bricolage Grotesque', sans-serif; */
+    font-family: 'DM Sans', sans-serif;
+
+
+}
 
 .unit-display{
-    background: pink;
+    /* background: pink; */
     display: flex;
     justify-content: flex-start;
     gap: 20px;
@@ -258,7 +280,8 @@ form{
 }
 
 .uni{
-    background: blue;
+    background: var(--lessdarkblue);
+    color: var(--white);
     display: flex;
     flex-direction: column;
     padding-left: 20px ;
@@ -267,6 +290,9 @@ form{
     width: 40%;
     height: 15vh;
     border-radius: 5px;
+    border: 1px solid var(--select);
+    font-family: 'DM Sans', sans-serif;
+
 
 }
 
@@ -278,12 +304,15 @@ form{
     display: flex;
     justify-content: flex-start;
     gap: 20px;
-    background: yellow;
+    /* background: yellow; */
     margin-top: 1%;
     height: 18vh;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+
 }
 .days{
-    background: blue;
+    background: var(--lessdarkblue);
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -291,13 +320,21 @@ form{
     width: 30%;
     height: 18vh;
     border-radius: 5px;
+    border: 1px solid var(--select);
 
 }
 .degs{
-    background: green;
-    width: 50%;
+    /* background: green; */
+    width: 90%;
     display: flex;
+    
     justify-content: space-between;
+}
+.degs > p{
+    font-size: 12px;
+}
+.forcast{
+    font-family: 'DM Sans', sans-serif;
 }
 
 .head{
@@ -305,15 +342,22 @@ form{
     margin: 1% auto;
     display: flex;
     justify-content: space-between;
-    background-color: pink;
+    color: var(--white);
+    /* background-color: pink; */
 }
 .pick{
-    width: 25%;
+    width: 28%;
     display: flex;
-    padding: 1%;
-    background: green;
+    padding: 2%;
+    background: var(--leastblue);
     color: var(--white);
     border-radius: 5%;
+    border: 1px solid var(--select);
+    cursor: pointer;
+}
+.pick > p{
+    font-size: 12px;
+
 }
 .pick::after{
     content: ">";
@@ -324,20 +368,40 @@ form{
     transition: transform 0.3s;
 }
 .hourlys{
-    width: 89%;
+    width: 96%;
     height: 80vh;
-    margin: 4% auto;
-    background: brown;
+    margin: 3% auto;
+    /* background: brown; */
     padding: 1%;
+    overflow-y: auto ;
 }
+.hourlys::-webkit-scrollbar {
+    width: 6px;
+}
+
+.hourlys::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.hourlys::-webkit-scrollbar-thumb {
+    background: var(--select);
+    border-radius: 10px;
+}
+.hourlys{
+    scroll-behavior: smooth;
+}
+
+
 .hours{
-    background: yellowgreen;
+    background: var(--leastblue);
+    border: 1px solid var(--select);
     padding: 5%;
-    margin-top: 4%;
+    margin-top: 3%;
     margin-bottom: 4%;
     display: flex;
     justify-content: space-between;
     border-radius: 5px;
+    color: var(--white);
 
 }
 .time{
@@ -353,7 +417,7 @@ form{
     left: 76%;
     border: 1px solid var(--select);
     border-radius: 3%;
-    display: none;
+    /* display: none; */
 
 
 }
@@ -366,5 +430,234 @@ form{
     font-family: 'DM Sans', sans-serif;
     font-size: 12px;
     cursor: pointer;
+
+}
+
+.iconimg{
+    width: 30px;
+    margin-top: -8px;
+}
+
+.mainimg{
+    width: 100px;
+    margin-top: -25px;
+    margin-left: -30%;
+}
+.hidden{
+    display: none !important;
+}
+
+.suggetions {
+  /* background: yellow; */
+  background: var(--leastblue);
+  border: 1px solid var(--select);
+  width: 26%;
+  margin-top: 0.5%;
+  position: absolute;
+  border-radius: 5px;
+  padding: 0.5%;
+}
+
+.suggetions p {
+  padding: 5px;
+  cursor: pointer;
+  /* background: yellow; */
+  margin-top: 1%;
+  border-radius: 5px;
+  color: white;
+}
+
+.suggetions p:hover {
+  background: var(--select);
+}
+
+.loading{
+    position: absolute;
+    left: 35.5%;
+    top: 57vh;
+    color: white;
+}
+
+.notfound{
+    color: white;
+    /* background: yellow; */
+    width: 50%;
+    text-align: center;
+    margin: 1% auto;
+    padding: 1%;
+    font-size: 18px;
+    font-family: 'DM Sans', sans-serif;
+
+    
+}
+
+.retry{
+    /* background: yellow; */
+    width: 50%;
+    margin: 3% auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'DM Sans', sans-serif;
+    padding: 1%;
+
+}
+.retry h2{
+    color: var(--white);
+}
+.retry p{
+    width: 60%;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 1%;
+    margin-top: 1%;
+    color: var(--lightgrey);
+}
+.rtbox{
+    display: flex;
+    gap: 3px;
+    padding: 1%;
+    background: var(--leastblue);
+    border: 1px solid var(--select);
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1%;
+}
+
+@media(max-width: 550px){
+    .units{
+        width: 20%;
+        
+      
+    }
+    .headline{
+       /* background: yellow; */
+       width: 80%;
+       /* text-align: center; */
+
+
+    }
+    .headline h2{
+        width: 60%;
+        margin-left: 15%;
+        word-spacing: 20%;
+        font-weight: 700;
+
+    }
+    .inputgroup{
+        display: flex;
+        flex-direction: column;
+        /* background: yellow; */
+        width: 100%;
+     
+    }
+    form{
+        width: 100%;
+        margin-bottom: 5%;
+        /* background: yellow; */
+
+    }
+    .type{
+        width: 96%;
+       
+    }
+    #press{ 
+        padding: 2%;
+ 
+    
+    }
+
+    .main-content{
+        display: flex;
+        flex-direction: column;
+        /* background: yellow; */
+        height: 280vh;
+    }
+
+    .display{
+        /* background: yellow; */
+        width: 100%;
+        /* background: brown; */
+        height: 175vh;
+    }
+
+    .display-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .description{
+        margin-top: -5%;
+        /* background: yellow; */
+        width: 70%;
+        text-align: center;
+        padding: 2%;
+
+    }
+    .locate{
+        margin-left: 20%;
+    }
+
+    .graphics{
+        margin-left: 10%;
+        gap: 30px;
+        /* background: blue; */
+    }
+    .mainimg{
+        width: 70px;
+        height: 70px;
+        margin-top: -1%;
+        /* margin-left: -30%; */
+    }
+    .unit-display{
+       /* background: green; */
+       display: flex;
+       flex-wrap: wrap;
+       gap: 10px;
+       padding: 1%;
+    
+       
+
+     
+    }
+
+    .uni{
+        flex: 0 0 calc(50% - 5px);
+        /* background-color: purple; */
+        box-sizing: border-box;
+        padding-left: 15%;
+    }
+
+
+
+    .forcast-display{
+        /* background: silver; */
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        height: 80vh;
+        padding: 2%;
+        /* padding-left: 3%; */
+
+        /* height: 0px; */
+    }
+
+    .days{
+        box-sizing: border-box;
+        width: 30%;
+        height: 25vh;
+        padding: 2%;
+
+    }
+    .title{
+        margin-left: 2%;
+    }
+    .forcast{
+        /* background: lightseagreen; */
+        width: 92%;
+        margin: 0 auto;
+    }
+
 
 }
